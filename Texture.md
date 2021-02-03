@@ -9,3 +9,5 @@ Textural classification follows Eicken and Lange (1989, Table 1)
 | Intermediate granular / columnar                   | 10<sup>-2</sup> - 10<sup>-1</sup> | slightly elongated; grains indented and interlocked                                      | oblong; strings of isolated pockets                                                 |
 | Mixed columnar/granular                            | < 10<sup>-2</sup> - > 10<sup>-1</sup> | domains of granular and columnar texture granular occurring next to each other           |                                                                                     |
 | Platelet                                           | < 10<sup>-2</sup> - 10<sup>-1</sup> | granular, mixed or intermediate c/g, inclusion-free, platy crystals in matrix              | pockets and layers within and between grains                                        |
+
+The bubble sizing is conform to Crabeck et al. (2016), who differentiated micro bubbles (Ø<1 mm), large bubbles (1mm<Ø<5mm) and macro bubbles (Ø>5 mm).
