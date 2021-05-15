@@ -1,1 +1,1 @@
-Welcome to the seaice wiki!
+Welcome to the PySIC wiki!
