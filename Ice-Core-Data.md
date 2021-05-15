@@ -1,4 +1,4 @@
-
+TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 
 V. 1.4.3
 - Added 'water salinity' metadata following 'water temperature' in ice temperature section of 'metadata-station'
