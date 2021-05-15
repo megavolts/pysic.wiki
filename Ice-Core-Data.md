@@ -8,3 +8,6 @@ V. 1.4.3
 
 V. 1.4.2
 - Update tab name 'metadata-coring' to 'metadata-station'
+
+V. 1.4.1
+- Ice core geometrical reference for ice, snow and seawater is defined by core in 'metadata-core'
