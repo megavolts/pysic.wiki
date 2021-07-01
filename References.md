@@ -1,0 +1,1 @@
+Eicken, H., & Lange, M. A. (1989). Development and properties of sea ice in the coastal regime of the southeastern Weddell Sea. Journal of Geophysical Research, 94(C6), 8193. https://doi.org/10.1029/jc094ic06p08193
