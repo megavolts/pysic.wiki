@@ -1,5 +1,8 @@
 TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 
+Future version:
+- Updated entries in the texture tab according to discussion within the MOSAiC group
+
 V. 1.4.6
 - General modification in header for temp, ECO, and salo18 sheet: in the header row merged cells of property have been unmerged. The property name is now display above the _value_ subheader of the properties. This will be extending to the other sheets (TM, snow, sackhole, seawater, density..., sediment, ct)
 - Modified ECO sheet. Since chl-a and phae are measured on the same sample, phae columns _sample ID_, _volume_ and _quality_ have been removed. Columns _sample ID_ , _volume_  and _quality_  are common for chl-a and phae. Chlorophyl-a, respectively phaeopigments values are stored in their respective _value_ column.
@@ -16,8 +19,7 @@ V. 1.4.4
 V. 1.4.3
 - Added 'water salinity' metadata following 'water temperature' in ice temperature section of 'metadata-station'
 - Update 'wind orientation' to 'wind direction' in cell A43 of 'metadata-station'
-- Added entry tab 'sackhole' with salinity, temperature
-- Updated entries in the texture tab according to discussion within the MOSAiC group
+- Added 'sackhole' sheet with salinity, temperature, nutrient
 
 V. 1.4.2
 - Update tab name 'metadata-coring' to 'metadata-station'
