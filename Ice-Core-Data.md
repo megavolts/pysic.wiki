@@ -5,7 +5,7 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Check if header parsing function works on triple row headers in tab `ct`
 
 
-## V. 1.4.6
+## V. 1.4.7
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
 - Minor modification in multiple tabs to homogenized headers formatting, and allow parsing with the updated header parsing function.
 - In `list` tab, added: `bare ice` as surface topography; `porous`, `low sediment load`, and `heavy sediment load` as quality.
