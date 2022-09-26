@@ -1,9 +1,10 @@
 TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 
 ## TODO:
-- Updated entries in the texture tab according to the discussion within the MOSAiC group
+- Updated entries in the texture tab according to the discussion within the MOSAiC group. Rename texture tab to stratigraphy
+- Insert texture tab for quantification of thin section according to MOSAiC Ice Gallery project
 - Check if header parsing function works on triple row headers in tab `ct`
-
+- Rewrite snow data parser
 
 ## V. 1.4.7
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
