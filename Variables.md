@@ -14,7 +14,7 @@
 Temperature measured are flagged according to:
 - information recorded at time of measurement in the field
 - large deviation from a "smooth profile". During the growth season, the smooth profile is a linear regression of the whole temperature profile. During the spring, it flags any large deviation from a moving average over 4 or 5 points.
-- any measurement above 0C
+- any measurement above 0 °C
 - temperature profile measured from the warmer to the colder ice core extremity have at most a likely good flag due to bad practice. 
 
 ## Flags:
