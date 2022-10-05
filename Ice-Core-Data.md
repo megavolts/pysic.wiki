@@ -9,6 +9,7 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - ECO tab: unmerged "Melted Value"
 - Seawater: add d_excess
 - density-densimetry remove vertical bar in-between cells F1:G1
+- TODO: if degree are decimal, then change minute and second from 0 to N/A
 
 ## V. 1.4.7
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
