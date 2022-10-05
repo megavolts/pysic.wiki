@@ -25,7 +25,8 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Added umol/m2s as unit for PAR reading in column B45 and B46
 
 ## V. 1.4.4
-- ?
+- Added diameter measurement in 'density-volume' sheet
+- TODO: Added isotope, trace metal in 'sackhole' sheet
 
 ## V. 1.4.3
 - Added 'water salinity' metadata following 'water temperature' in ice temperature section of 'metadata-station'
