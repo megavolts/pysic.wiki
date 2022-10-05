@@ -5,6 +5,7 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Insert texture tab for quantification of thin section according to MOSAiC Ice Gallery project
 - Check if header parsing function works on triple row headers in tab `ct`
 - Rewrite snow data parser
+- Change salinity unit from PSU to non-unit 
 
 ## V. 1.4.7
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
