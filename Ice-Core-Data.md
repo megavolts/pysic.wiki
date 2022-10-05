@@ -19,7 +19,7 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - General modification in header for temp, ECO, and salo18 sheet: in the header row merged cells of property have been unmerged. The property name is now display above the _value_ subheader of the properties. This will be extending to the other sheets (TM, snow, sackhole, seawater, density..., sediment, ct)
 - Modified ECO sheet. Since chl-a and phae are measured on the same sample, phae columns _sample ID_, _volume_ and _quality_ have been removed. Columns _sample ID_ , _volume_  and _quality_  are common for chl-a and phae. Chlorophyl-a, respectively phaeopigments values are stored in their respective _value_ column.
 - Modified salo18 sheet. Since d18O and dD are measured on the sample, dD columns _sample ID_ and _quality_ have been removed. Columns _sample ID_ and _quality_ are now common for d18O and dD. d18O, respectively dD, and d_excess values are stored in their respective _value_ column.
-
+- Change salinity unit from PSU to unitless (-) on `metadata-station`
 ## V. 1.4.5
 - Minor border formatting of metadata-station
 - Move unit under weather from column D (D42, D43, D44) to column B (B42, B43, B44)
