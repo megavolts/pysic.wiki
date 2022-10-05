@@ -8,6 +8,7 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Change salinity unit from PSU to non-unit 
 - ECO tab: unmerged "Melted Value"
 - Seawater: add d_excess
+- density-densimetry remove vertical bar in-between cells F1:G1
 
 ## V. 1.4.7
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
