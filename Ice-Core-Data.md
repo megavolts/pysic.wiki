@@ -28,13 +28,16 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Added umol/m2s as unit for PAR reading in column B45 and B46
 
 ## V. 1.4.4
+Modified for the MOSAiC follow-up field campaign in Utqiaġvik to capture spring melt during the Spring 2021.
 - Added diameter measurement in 'density-volume' sheet
-- TODO: Added isotope, trace metal in 'sackhole' sheet
+- Added 'TM' sheet for specific trace metal core
+- Added property entry for trace metal (TM) and trace metal ligand (TM ligand) in seawater, brine and snow
+- Added 'TM', 'TM ligand', 'd18O' and 'dD to 'sackhole' sheet
 
 ## V. 1.4.3
 - Added 'water salinity' metadata following 'water temperature' in ice temperature section of 'metadata-station'
 - Update 'wind orientation' to 'wind direction' in cell A43 of 'metadata-station'
-- Added 'sackhole' sheet with salinity, temperature, nutrient
+- Added 'sackhole' sheet for brine collected in sackhole
 
 ## V. 1.4.2
 - Update tab name 'metadata-coring' to 'metadata-station'
