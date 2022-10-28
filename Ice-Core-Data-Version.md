@@ -31,7 +31,7 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 Modification of the MOSAiC template (1.3.1 - 1.4.3) for the MOSAiC follow-up spring field campaign in Utqiaġvik during the Spring 2021 which included trace metal measurement in sea ice, seawater, snow, brine.
 - Added `TM` tab for specific trace metal core
 - Added diameter measurement in 'density-volume' sheet
-- Added 'd18O' and 'dD to `sackhole` property tab
+- Added 'd18O' and 'dD' property (ID, value, quality) and remove 'nutrient_volume' in `sackhole` property tab
 
 ## V. 1.4.3
 - Added 'water salinity' metadata under 'water temperature' in 'ice temperature' section of `metadata-station` 
