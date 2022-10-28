@@ -26,13 +26,12 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Minor border formatting of metadata-station
 - Move unit under weather from column D (D42, D43, D44) to column B (B42, B43, B44)
 - Added umol/m2s as unit for PAR reading in column B45 and B46
-
+- TODO: seawater, snow, sackhole need to account for TM and TM Ligand
 ## V. 1.4.4
-Major modification of MOSAiC template (1.3.1 - 1.4.3) for the MOSAiC follow-up spring field campain in Utqiaġvik during the Spring 2021 to include trace metal measurement in sea ice, seawater, snow, brine.
+Modification of the MOSAiC template (1.3.1 - 1.4.3) for the MOSAiC follow-up spring field campaign in Utqiaġvik during the Spring 2021 which included trace metal measurement in sea ice, seawater, snow, brine.
 - Added `TM` tab for specific trace metal core
-- Added columns for trace metal (TM) and trace metal ligand (TM ligand) in `seawater` and `snow`
-- Added 'TM', 'TM ligand', 'd18O' and 'dD to `sackhole` property tab
 - Added diameter measurement in 'density-volume' sheet
+- Added 'd18O' and 'dD to `sackhole` property tab
 
 ## V. 1.4.3
 - Added 'water salinity' metadata under 'water temperature' in 'ice temperature' section of `metadata-station` 
