@@ -23,10 +23,10 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Modified salo18 sheet. Since d18O and dD are measured on the sample, dD columns _sample ID_ and _quality_ have been removed. Columns _sample ID_ and _quality_ are now common for d18O and dD. d18O, respectively dD, and d_excess values are stored in their respective _value_ column.
 
 ## V. 1.4.5
-- Minor border formatting of metadata-station
-- Move unit under weather from column D (D42, D43, D44) to column B (B42, B43, B44)
-- Added umol/m2s as unit for PAR reading in column B45 and B46
-- TODO: seawater, snow, sackhole need to account for TM and TM Ligand
+- Minor formatting in `metadata-station`
+- Move unit from column D (D42, D43, D44) to column B (B42, B43, B44) in 'weather' section of `metadata-station` 
+- Added umol/m2s as unit for PAR reading in column B45 and B46 in 'weather' section of `metadata-station` 
+
 ## V. 1.4.4
 Modification of the MOSAiC template (1.3.1 - 1.4.3) for the MOSAiC follow-up spring field campaign in Utqiaġvik during the Spring 2021 which included trace metal measurement in sea ice, seawater, snow, brine.
 - Added `TM` tab for specific trace metal core
