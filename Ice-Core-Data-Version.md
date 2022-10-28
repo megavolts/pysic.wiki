@@ -28,11 +28,11 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Added umol/m2s as unit for PAR reading in column B45 and B46
 
 ## V. 1.4.4
-Modified for the MOSAiC follow-up field campaign in Utqiaġvik to capture spring melt during the Spring 2021.
+Major modification of MOSAiC template (1.3.1 - 1.4.3) for the MOSAiC follow-up spring field campain in Utqiaġvik during the Spring 2021 to include trace metal measurement in sea ice, seawater, snow, brine.
+- Added `TM` tab for specific trace metal core
+- Added columns for trace metal (TM) and trace metal ligand (TM ligand) in `seawater` and `snow`
+- Added 'TM', 'TM ligand', 'd18O' and 'dD to `sackhole` property tab
 - Added diameter measurement in 'density-volume' sheet
-- Added 'TM' sheet for specific trace metal core
-- Added property entry for trace metal (TM) and trace metal ligand (TM ligand) in seawater, brine and snow
-- Added 'TM', 'TM ligand', 'd18O' and 'dD to 'sackhole' sheet
 
 ## V. 1.4.3
 - Added 'water salinity' metadata under 'water temperature' in 'ice temperature' section of `metadata-station` 
@@ -40,11 +40,11 @@ Modified for the MOSAiC follow-up field campaign in Utqiaġvik to capture spring
 - Added `sackhole` tab for brine collected in sackhole
 
 ## V. 1.4.2
-- Update `tex` property: header for subheader 'section' changed from 'stratigraphy' to 'core'
+- Update `tex` property tab: header for subheader 'section' changed from 'stratigraphy' to 'core'
 
 ## V. 1.4.1
-- Ice core geometrical reference for ice, snow and seawater is defined by core in 'metadata-core'
-- Update tab name 'metadata-coring' to 'metadata-station'
+- Ice core geometrical reference for ice, snow and seawater is defined by core in `metadata-core`
+- Update `metadata-coring` property tab to `metadata-station`
 
 ## V. 1.3.1
 - Template modified during Leg 1 of the MOSAiC expedition by Marc Oggier. It was used later during Leg 2 and 3.
