@@ -35,15 +35,19 @@ Modified for the MOSAiC follow-up field campaign in Utqiaġvik to capture spring
 - Added 'TM', 'TM ligand', 'd18O' and 'dD to 'sackhole' sheet
 
 ## V. 1.4.3
-- Added 'water salinity' metadata following 'water temperature' in ice temperature section of 'metadata-station'
-- Update 'wind orientation' to 'wind direction' in cell A43 of 'metadata-station'
-- Added 'sackhole' sheet for brine collected in sackhole
+- Added 'water salinity' metadata under `water temperature` in 'ice temperature' section of `metadata-station` 
+- Updated 'wind orientation' to 'wind direction' in 'weather information' section of `metadata-station` 
+- Added `sackhole` tab for brine collected in sackhole
 
 ## V. 1.4.2
-- Update tab name 'metadata-coring' to 'metadata-station'
+- Update `tex` property: header for subheader 'section' changed from 'stratigraphy' to 'core'
 
 ## V. 1.4.1
 - Ice core geometrical reference for ice, snow and seawater is defined by core in 'metadata-core'
+- Update tab name 'metadata-coring' to 'metadata-station'
+
+## V. 1.3.1
+- Template used during the MOSAiC expedition onboard F/S Polarstern
 
 ## V. 1.2
 Ice core data version used at the start of the MOSAiC Expedition
