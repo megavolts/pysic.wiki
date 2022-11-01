@@ -14,15 +14,17 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - TODO: `metadata-station`: change seawater salinity from PSU to - (unitless)
 
 ## V. 1.4.7
+- First row header cells are unmerged. Header label is placed in same column as subheader _value, or _id if _value is not existing. If netiher _value or _id exists, then the header label is place in the first cell of the unmerged cells.
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
-- Minor modification in multiple tabs to homogenized headers formatting, and allow parsing with the updated header parsing function.
-- In `list` tab, added: `bare ice` as surface topography; `porous`, `low sediment load`, and `heavy sediment load` as quality.
-- Modify salinity unit from PSU to unitless (-) in `metadata-station` sheet.
+- In `metadata-statoin`, changed salinity unit from PSU to - (unitless)
+- In `snow`, added 'd_excess'
+- In `list`, added: 'bare ice' as surface topography; 'porous', 'light sediment load', and 'heavy sediment load' as quality.
+
 
 ## V. 1.4.6
-- General modification in header for temp, ECO, and salo18 sheet: in the header row merged cells of property have been unmerged. The property name is now display above the _value_ subheader of the properties. This will be extending to the other sheets (TM, snow, sackhole, seawater, density..., sediment, ct)
-- Modified ECO sheet. Since chl-a and phae are measured on the same sample, phae columns _sample ID_, _volume_ and _quality_ have been removed. Columns _sample ID_ , _volume_  and _quality_  are common for chl-a and phae. Chlorophyl-a, respectively phaeopigments values are stored in their respective _value_ column.
-- Modified salo18 sheet. Since d18O and dD are measured on the sample, dD columns _sample ID_ and _quality_ have been removed. Columns _sample ID_ and _quality_ are now common for d18O and dD. d18O, respectively dD, and d_excess values are stored in their respective _value_ column.
+- Modified salo18 sheet. As d18O and dD are measured on the sample, dD columns _sample ID_ and _quality_ have been removed. Added column for 'd_excess_value'. _sample, _ID, and_quality are common for 'd18O', 'dD' and 'd_excess'
+- Modified ECO sheet. As chlorophyl-a and phaeopigments are measured on the same sample, phae columns _ID, _volume and _quality are removed. Metadata _ID , _volume  and _quality  are common for 'chl-a' and 'phae'. 'chl-a' and 'phaeo' values are stored in their respective _value column.
+- Modified `snow`. As 'd180' and 'dD' are measured on the same sample, 'dD_ID' and 'dD_quality' are removed. _sample, _ID, and_quality are common for 'd18O' and 'dD'. 
 
 ## V. 1.4.5
 - Minor formatting in `metadata-station`
