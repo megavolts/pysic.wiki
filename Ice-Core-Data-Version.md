@@ -17,7 +17,6 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 ## V. 1.4.7
 - First row header cells are unmerged. Header label is placed in same column as subheader _value, or _id if _value is not existing. If netiher _value or _id exists, then the header label is place in the first cell of the unmerged cells.
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
-- In `metadata-station`, changed salinity unit from PSU to - (unitless)
 - In `list`, added: 'bare ice' as surface topography; 'porous', 'light sediment load', and 'heavy sediment load' as quality.
 
 
