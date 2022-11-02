@@ -11,7 +11,7 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 Schedule updated version to push MOSAiC ice core data to PANGAEA
 
 ## V. 1.4.9
-- Major formatting to standardize cell height and width
+- TODO: Major formatting to standardize cell height and width
 
 ## V. 1.4.8
 - Unmerged all merged remaining headers, and homogenized headers, subheaders and units
