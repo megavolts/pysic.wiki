@@ -7,8 +7,8 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Rewrite snow data parser
 - TODO: if degree are decimal, then change minute and second from 0 to N/A
 
-# V. 2.0
-Last update version to push MOSAiC ice core data to PANGAEA
+## V. 2.0
+Schedule updated version to push MOSAiC ice core data to PANGAEA
 
 ## V. 1.4.9
 - Major formatting to standardize cell height and width
