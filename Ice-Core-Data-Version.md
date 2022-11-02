@@ -5,20 +5,31 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Insert texture tab for quantification of thin section according to MOSAiC Ice Gallery project
 - Check if header parsing function works on triple row headers in tab `ct`
 - Rewrite snow data parser
-- Change salinity unit from PSU to non-unit 
-- ECO tab: unmerged "Melted Value"
-- Seawater: add d_excess
-- density-densimetry remove vertical bar in-between cells F1:G1
 - TODO: if degree are decimal, then change minute and second from 0 to N/A
-- TODO: `metadata-station`: rename rename water to seawater for water temperature and water salinity
-- TODO: `metadata-station`: change seawater salinity from PSU to - (unitless)
-- In `snow`, added 'd_excess'
+
+# V. 2.0
+Last update version to push MOSAiC ice core data to PANGAEA
+
+## V. 1.4.9
+- Major formatting to standardize cell height and width
+
+## V. 1.4.8
+- Unmerged all merged remaining headers, and homogenized headers, subheaders and units
+- Corrected minor formatting issue
+- Changed 'water' to 'seawater' in `metadata-sation`
+- Changed salinity unit from 'PSU' to '-' (unitless) in `metadata-station` for seawater salinity
+- Corrected, as needed, typo in 'Depth' to 'depth' in `salo18`
+- Changed salinity unit from '‰' to '-' (unitless) in `snow`, `sackhole`, `seawater`, and `ct`
+- Renamed `tex` to `stratigraphy`
+- Changed 'Core' to 'core section' in `stratigraphy`
+- Corrected various header to 'snow micropen SMP' in `snow`
+- Changed snow micropen SMP subheader order to 'ID', 'Reading', 'Action' in `snow`
+- Add 'd_excess' column in `snow` and `seawater`
 
 ## V. 1.4.7
 - First row header cells are unmerged. Header label is placed in same column as subheader _value, or _id if _value is not existing. If netiher _value or _id exists, then the header label is place in the first cell of the unmerged cells.
 - Added `eco-pool` tab to record eco properties measured on ice core pool.
 - In `list`, added: 'bare ice' as surface topography; 'porous', 'light sediment load', and 'heavy sediment load' as quality.
-
 
 ## V. 1.4.6
 - Modified salo18 sheet. As d18O and dD are measured on the sample, dD columns _sample ID_ and _quality_ have been removed. Added column for 'd_excess_value'. _sample, _ID, and_quality are common for 'd18O', 'dD' and 'd_excess'
