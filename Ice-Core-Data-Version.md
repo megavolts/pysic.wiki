@@ -7,11 +7,12 @@ TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 - Rewrite snow data parser
 - TODO: if degree are decimal, then change minute and second from 0 to N/A
 
-## V. 2.0
+## V. 1.5
 Schedule updated version to push MOSAiC ice core data to PANGAEA
 
 ## V. 1.4.9
-- TODO: Major formatting to standardize cell height and width
+- Major formatting to standardize cell height and width
+- Add 'ice surface ablation (m)' entry in case it is known or measrued during the melt season. By default N/M
 
 ## V. 1.4.8
 - Unmerged all merged remaining headers, and homogenized headers, subheaders and units
