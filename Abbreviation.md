@@ -6,7 +6,7 @@
 * $y_{top}$, $y_{sup}$: distance from vertical ice reference to the upper horizon of the section
 * $y_{bot}$, $y_{low}$: distance from vertical ice reference to the lower horizon of the section
 * $H_s$: ice thickness
-* $H_s,i$: ice thickness measurement $i$
+* $H_{s,i}$: ice thickness measurement $i$
 * $H_{s,m}$: mean of all ice thickness measurement $H_{s,m}$
 * $v_{ref,loc}$: location of ice surface set as ice reference
 * $v_{ref,dir}$: direction of vertical reference:
