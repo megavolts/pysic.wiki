@@ -1,5 +1,5 @@
 ## Variable
-* $H_i$: ice thickess
+* $H_i$: ice thickness
 * $H_d$: ice draft
 * $H_f$: ice freeboard (computed as $H_f = H_i - H_d$)
 * $l_c$: ice core length
@@ -8,12 +8,16 @@
 * $H_s$: ice thickness
 * $H_s,i$: ice thickness measurement $i$
 * $H_{s,m}$: mean of all ice thickness measurement $H_{s,m}$
-* $v_ref_loc$: location of ice surface set as ice reference
-* $v_ref_dir$: direction of vertical reference:
+* $v_{ref,loc}$: location of ice surface set as ice reference
+* $v_{ref,dir}$: direction of vertical reference:
 ** $down$: positive away from the sky
 ** $up$: positive toward the sky
-* $v_ref_h$: vertical offset from ice reference according to $v_ref_loc$, $v_ref_dir$, default $v_ref_h=0$
-
+* $v_{ref,h}$: vertical offset from ice reference according to $v_ref_loc$, $v_ref_dir$, default $v_ref_h=0$
+* $S$, $S_b$: bulk salinity of section
+* $T$: temperature
+* $G$: conductance of material, independent of temperature; Inverse of resistance
+* $\sigma$: conductivity of sea ice, dependent of temperature
+* $T_\sigma$: temperature of sample at which conductivity was measured
 
 ## Location
 Nested list with generic location (1st indent) and specific location (2nd indent)
