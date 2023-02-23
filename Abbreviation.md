@@ -1,18 +1,23 @@
-## Variable
+## Variables
 * $H_i$: ice thickness
 * $H_d$: ice draft
 * $H_f$: ice freeboard (computed as $H_f = H_i - H_d$)
-* $l_c$: ice core length
+* $H_s$: snow thickness
+* $l_c$, $L_c$: ice core length
 * $y_{top}$, $y_{sup}$: distance from vertical ice reference to the upper horizon of the section
 * $y_{bot}$, $y_{low}$: distance from vertical ice reference to the lower horizon of the section
-* $H_s$: ice thickness
-* $H_{s,i}$: ice thickness measurement $i$
-* $H_{s,m}$: mean of all ice thickness measurement $H_{s,m}$
+* $h_s$: height of section ($h_{s,i} = |y_{top} - y_{bot}|$
+* $H_{s,i}$: snow thickness measurement $i$
+* $H_{s,m}$: mean of all snow thickness measurement $H_{s,m}$
+
+### Core references
 * $v_{ref,loc}$: location of ice surface set as ice reference
 * $v_{ref,dir}$: direction of vertical reference:
 ** $down$: positive away from the sky
 ** $up$: positive toward the sky
 * $v_{ref,h}$: vertical offset from ice reference according to $v_ref_loc$, $v_ref_dir$, default $v_ref_h=0$
+
+### Properties
 * $S$, $S_b$: bulk salinity of section
 * $T$: temperature
 * $G$: conductance of material, independent of temperature; Inverse of resistance
