@@ -13,8 +13,8 @@
 ### Core references
 * $v_{ref,loc}$: location of ice surface set as ice reference
 * $v_{ref,dir}$: direction of vertical reference:
-** $down$: positive away from the sky
-** $up$: positive toward the sky
+    * $down$: positive away from the sky
+    * $up$: positive toward the sky
 * $v_{ref,h}$: vertical offset from ice reference according to $v_ref_loc$, $v_ref_dir$, default $v_ref_h=0$
 
 ### Properties
@@ -39,13 +39,11 @@ Nested list with generic location (1st indent) and specific location (2nd indent
 * LAB: Laboratlaboratory / artificial grown sea ice
     * CRREL: Cold Region Research and Engineering Laboratory, Hanover, New-Hampshire
     * UAF: University of Alaska, Fairbank
-* PS122: MOSAiC Expedition
+* PS122-LN_WN-DN-: MOSAiC Expedition
     * FYI: First year ice site  
     * SYI: Second year ice site
+    * LN: Leg number
+    * WN: Week number
+    * DN: Deployment number according to DSHIP, also known as event ID
 * SID: SIDEx Expedition
     * BS: Beaufort Sea 
-
-
-</body>
-
-</html>
