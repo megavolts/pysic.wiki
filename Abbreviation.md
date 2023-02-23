@@ -24,6 +24,11 @@
 * $\sigma$: conductivity of sea ice, dependent of temperature
 * $T_\sigma$: temperature of sample at which conductivity was measured
 
+### Ice age:
+* FYI: First Year Ice
+* SYI: Second Year Ice
+* LI, NI: Lead Ice or New Ice
+
 ## Location
 Nested list with generic location (1st indent) and specific location (2nd indent)
 
