@@ -1,3 +1,9 @@
+## Variable
+* H_i: ice thickess
+* H_d: ice draft
+* H_f: ice freeboard (computed as H_f = H_i - H_d)
+
+
 ## Location
 Nested list with generic location (1st indent) and specific location (2nd indent)
 
