@@ -1,11 +1,15 @@
 TODO: find a common quality control flag system with team ECO and ICE of MOSAiC.
 
 ## TODO:
-- Updated entries in the texture tab according to the discussion within the MOSAiC group. Rename texture tab to stratigraphy
+- Updated entries in the texture tab according to the discussion within the MOSAiC group. ~Rename texture tab to stratigraphy~
+***
+
 - Insert texture tab for quantification of thin section according to MOSAiC Ice Gallery project
 - Check if header parsing function works on triple row headers in tab `ct`
 - Rewrite snow data parser
 - TODO: if degree are decimal, then change minute and second from 0 to N/A
+- Insert Bottomfast ice metadata information
+
 
 ## V. 1.5
 Schedule updated version to push MOSAiC ice core data to PANGAEA
