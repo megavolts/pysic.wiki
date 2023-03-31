@@ -11,7 +11,8 @@
 - Develop webserver to enter data
 
 ## V. 1.5
-Schedule updated version to push MOSAiC ice core data to PANGAEA
+- Schedule updated version to push MOSAiC ice core data to PANGAEA
+- Creation of `texture` tab for microstructural analysis of sea ice using thin and thick section imagery. Developed by Marc Oggier, funded by NSF Award OPP-2143546
 
 ## V. 1.4.9
 - Major formatting to standardize cell height and width
@@ -63,8 +64,11 @@ Modification of the MOSAiC template (1.3.1 - 1.4.3) for the MOSAiC follow-up spr
 - Ice core geometrical reference for ice, snow and seawater is defined by core in `metadata-core`
 - Update `metadata-coring` property tab to `metadata-station`
 
-## V. 1.3.1
+## V. 1.3 and 1.3.1
 - Template modified during Leg 1 of the MOSAiC expedition by Marc Oggier. It was used later during Leg 2 and 3.
 
-## V. 1.2
-- Template prepared for the MOSAiC expedition to store ice core data version.
+## V. 1.2M
+- Template prepared for the MOSAiC expedition to store ice core data version, used during Leg 1
+- Addition of 'DATA VERSION' in `metadata-core`
+## V. 1.0 and V. 1.1
+- Template used to standarized the SIZONeT Ice Core Dataset
