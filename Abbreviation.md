@@ -1,9 +1,9 @@
 ## Variables
-* $H_i$: ice thickness
-* $H_d$: ice draft
-* $H_f$: ice freeboard (computed as $H_f = H_i - H_d$)
-* $H_s$: snow thickness
-* $l_c$, $L_c$: ice core length
+* $H_i$, H_i: ice thickness
+* $H_d$, H_d: ice draft
+* $H_f$, H_f: ice freeboard (computed as $H_f = H_i - H_d$)
+* $H_s$, H_s: snow thickness
+* $l_c$, $L_c$, L_c: ice core length
 * $y_{top}$, $y_{sup}$: distance from vertical ice reference to the upper horizon of the section
 * $y_{bot}$, $y_{low}$: distance from vertical ice reference to the lower horizon of the section
 * $h_s$: height of section ($h_{s,i} = |y_{top} - y_{bot}|$
