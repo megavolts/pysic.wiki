@@ -11,7 +11,7 @@
 * $H_{s,m}$: mean of all snow thickness measurement $H_{s,m}$
 
 ### Core references
-* $v_{ref,loc}$: location of ice surface set as ice reference
+* $v_{ref,loc}$: location of ice surface set as ice reference ('ice surface' or 'ice bottom')
 * $v_{ref,dir}$: direction of vertical reference:
     * $down$: positive away from the sky
     * $up$: positive toward the sky
